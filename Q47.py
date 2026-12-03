@@ -1,0 +1,8 @@
+l = list("abc")
+t = tuple([1, 2, 3])
+d = dict(name="Amit", age=20)
+d2 = dict([("x", 1), ("y", 2)])
+print("list() :", l)
+print("tuple():", t)
+print("dict() :", d)
+print("dict() from pairs:", d2)

@@ -1,0 +1,6 @@
+print("int(7.8)   =", int(7.8))
+print("int('42')  =", int("42"))
+print("float(5)   =", float(5))
+print("float('3.5') =", float("3.5"))
+print("str(100)   =", str(100))
+print("str(2.5)   =", str(2.5))

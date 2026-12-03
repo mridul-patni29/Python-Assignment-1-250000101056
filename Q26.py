@@ -1,0 +1,5 @@
+s = input("Enter a number: ")
+n = int(s)
+print("Type of input :", type(s))
+print("Type after int():", type(n))
+print("Number + 10 =", n + 10)
